@@ -1,23 +1,21 @@
-import { GoogleGenAI } from '@google/genai'
 
-const ai = new GoogleGenAI({
-    apiKey: import.meta.env.VITE_GEMINI_API_KEY
-})
+import axios from 'axios'
+
+const WORKER_URL = 'https://my-chatbot-backend.krishnanathks2003.workers.dev/'
 
 export const generateResponse = async (message) => {
     try {
-        const response = await ai.models.generateContent({
-            model: 'gemini-3.6-flash',
-            contents: message,
-              config: {
-            systemInstruction: 'Give professional, clear and concise short answers and no un wanted symbols make small heading and answer in a paragraph most important the response needed to be faster as possible .'
-        }
+
+        const response = await axios.post(WORKER_URL, {
+            message
         })
 
-        return response.text
+        return response.data.reply
 
     } catch (error) {
-        console.error('Gemini API Error:', error)
+
+        console.error('Chatbot Error:', error)
         throw error
+
     }
 }
