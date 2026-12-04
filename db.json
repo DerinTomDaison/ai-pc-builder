@@ -1,0 +1,246 @@
+{
+  "processors": [
+    {
+      "id": "1",
+      "name": "AMD Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "price": 349,
+      "category": "Processor",
+      "socket": "AM5",
+      "cores": 8,
+      "image": "https://m.media-amazon.com/images/I/51HqC0rU9HL._AC_SX300_SY300_QL70_FMwebp_.jpg",
+      "amazonLink": "https://www.amazon.com/AMD-Ryzen-7800X3D-16-Thread-Processor/dp/B0BTZB7F88/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "2",
+      "name": "Intel Core i7-14700K",
+      "brand": "Intel",
+      "price": 369,
+      "category": "Processor",
+      "socket": "LGA1700",
+      "cores": 20,
+      "image": "https://images.openai.com/static-rsc-4/mNX057yB2yH1dWJaVNK_4H7vzE1_z_MSFzEYOzUqM7oGsbfGqlV-NAwHFqaizldU2nFjxepzxABB_Ni-paCMpQ0GkoBeTsJ44bvAM_3pJUDmxL6fKssNlkNqS19FrGydf6CWgIJJiaSD-x0nJ7vn06MH9Phh_1lzR-mmPMqRXojRLclIhgGkNnRrheUGyxnP?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/i7-14700K-Desktop-Processor-Integrated-Graphics/dp/B0CGJ41C9W/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "3",
+      "name": "AMD Ryzen 5 7600",
+      "brand": "AMD",
+      "price": 189,
+      "category": "Processor",
+      "socket": "AM5",
+      "cores": 6,
+      "image": "https://images.openai.com/static-rsc-4/7LiR5rdnbBEa6MqDcekURjj9O1ymPgDsftSz931V0kmfo7i56uGUsG9NoB56CnIln3Sm_76jDKFWxyEDbAgsJQRDY8t013RuLlgWnQHYTCI8wgFf1gQkM8lGyNwUoMJ4S1VZ50Msz6J6fHsbdJifEy8DTIS57mjKmcQIIjDaS6Ajf9zbdyXCU-_Jm1HCDGy0?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/AMD-7600-12-Thread-Unlocked-Processor/dp/B0BMQJWBDM/ref=sr_1_2?sr=8-2"
+    }
+  ],
+  "graphicsCards": [
+    {
+      "id": "1",
+      "name": "NVIDIA RTX 4070 Super",
+      "brand": "NVIDIA",
+      "price": 599,
+      "category": "Graphics Card",
+      "vram": "12GB",
+      "image": "https://m.media-amazon.com/images/I/71qIJjDVfzL._AC_SX355_.jpg",
+      "amazonLink": "https://www.amazon.com/GIGABYTE-GeForce-WINDFORCE-Graphics-GV-N407SWF3OC-12GD/dp/B0CSJV61BN/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "2",
+      "name": "NVIDIA RTX 4060",
+      "brand": "NVIDIA",
+      "price": 299,
+      "category": "Graphics Card",
+      "vram": "8GB",
+      "image": "https://m.media-amazon.com/images/I/71wv2w6edAL._AC_SX300_SY300_QL70_FMwebp_.jpg",
+      "amazonLink": "https://www.amazon.com/GIGABYTE-GeForce-WINDFORCE-Graphics-GV-N4060WF2OC-8GD/dp/B0C8JZNLZL/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "3",
+      "name": "AMD Radeon RX 9060 XT",
+      "brand": "AMD",
+      "price": 499,
+      "category": "Graphics Card",
+      "vram": "16GB",
+      "image": "https://m.media-amazon.com/images/I/71IHZE7uAcL._AC_SY355_.jpg",
+      "amazonLink": "https://www.amazon.com/XFX-Radeon-Triple-Gaming-RX-96TS316BA/dp/B0F8128Y33/ref=sr_1_2?sr=8-2"
+    }
+  ],
+  "ram": [
+    {
+      "id": "1",
+      "name": "Corsair Vengeance 32GB DDR5",
+      "brand": "Corsair",
+      "price": 99,
+      "category": "RAM",
+      "capacity": "32GB",
+      "type": "DDR5",
+      "image": "https://images.openai.com/static-rsc-4/Bb1LT_9nh7kmvKbXPwWu_SKDrVbg8VWFk11oGAEXn4hSJiHKJ_g0lZnMnhak6XGJgyZ7H_AZFRTrsR4jBCtPLJSAnKgKtD-pD6m2UZhO-OWV1STpDwSIWra0C69UCfuJLK6nwcn6VcfNaqG-2RpxOD9njK4M9LWPs_7kMugcVQjHkkzhdm9rmPUWI1dYYrv_?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/CORSAIR-Vengeance-6000MHz-Compatible-CML32GX5M2D6000Z38/dp/B0HC887B5X/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "2",
+      "name": "Kingston Fury Beast 16GB DDR4",
+      "brand": "Kingston",
+      "price": 45,
+      "category": "RAM",
+      "capacity": "16GB",
+      "type": "DDR4",
+      "image": "https://images.openai.com/static-rsc-4/_3sFGmafEi_phuMMrfmLq7hg_7pck7rDTQw2NAKJFUBEgorNpEaFoHHzIEewDggKw3wCEAUVFQqKmXsn0JSyrtDuN4qtfK8MZhCi8pwqxAYnbK5whtYlWnnu0cID4sfF2YMwi444dv-AT451sVzG25Qu-T2K2IprRpZrrf6DWyA?purpose=inline",
+      "amazonLink": "https://www.amazon.com/16GB-3200MHz-DDR4-Beast-Black/dp/B097K2WBL3/ref=sr_1_2?sr=8-2"
+    }
+  ],
+  "motherboards": [
+    {
+      "id": "1",
+      "name": "MSI MAG B650 Tomahawk",
+      "brand": "MSI",
+      "price": 199,
+      "category": "Motherboard",
+      "socket": "AM5",
+      "image": "https://images.openai.com/static-rsc-4/VKmPvvyJFtAvndCQZR1iziAC8LuVIAsH-dVCG8-WCVVhkX-h1yx_TJ0SDk2k5FBkC4YdctYdk4i_XEFoLTC7lvC-Y4leISp4qFwI9kEBM7i-9VSkWjayaPwY12sZAKrNCiKqyqryhtM4iqxoZ-BWHVm8nDqOen-Pp-Hsj-ute-gijLqNtlTEwTBUGZo_P1GC?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/MSI-B650-Tomahawk-Motherboard-Processors/dp/B0BHCCNSRH/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "2",
+      "name": "ASUS ROG Strix B760-A",
+      "brand": "ASUS",
+      "price": 219,
+      "category": "Motherboard",
+      "socket": "LGA1700",
+      "image": "https://m.media-amazon.com/images/I/71srVYwROcL._AC_SY355_.jpg",
+      "amazonLink": "https://www.amazon.com/ASUS-STRIX-B760-GAMING-Intel/dp/B0BRY2WXBK/ref=sr_1_1?sr=8-1"
+    }
+  ],
+  "storage": [
+    {
+      "id": "1",
+      "name": "Samsung 990 PRO 1TB",
+      "brand": "Samsung",
+      "price": 99,
+      "category": "Storage",
+      "capacity": "1TB",
+      "type": "NVMe SSD",
+      "image": "https://images.openai.com/static-rsc-4/9D-X4imcmdxXF4M-QYwITeQBoPmD3thHQ8foeKTUlIXdBunyHndoV5vTtPVMNYW7Hp-NZ45OMd9qAZGy6cP5xxE02F0-CUMNdFNFII9t7cum5VLIkBJYcCT5CEY4kzAfr8i__os4nfwrAy1YBsYZ4ndHoYcd8u2VyLjxHz7v3nZnZp4VP62Gp-7-IfRiIKif?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/Samsung-Transfer-Internal-MZ-V9P1T0B-EC/dp/B0BPXQ9BDV/ref=sr_1_1?sr=8-1"
+    },
+    {
+      "id": "2",
+      "name": "WD Blue SN580 2TB",
+      "brand": "Western Digital",
+      "price": 119,
+      "category": "Storage",
+      "capacity": "2TB",
+      "type": "NVMe SSD",
+      "image": "https://images.openai.com/static-rsc-4/K1oYaf8ddptikMAuCCEea2-vVqfv9R1AUuDs8jtV2Q38C9N4GH6ek-4HsyDyRk3bIvx32BCbYrhDvHBknXjieEs3GxClJYYjwUHaLhyDcWl-V2UCtLKJZeCrp1iyjxhLGVZwKWWA5pA3setqgOi7H5XJAhE76ww3xuC59tNvvBZawR3L8BNTuZf_lcH69d8Q?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/Western-Digital-SN5000-Internal-Solid/dp/B0D7MKYNLX/ref=sr_1_1?sr=8-1"
+    }
+  ],
+  "powerSupplies": [
+    {
+      "id": "1",
+      "name": "Corsair RM750e",
+      "brand": "Corsair",
+      "price": 99,
+      "category": "Power Supply",
+      "wattage": "750W",
+      "image": "https://images.openai.com/static-rsc-4/ZAxk_gkqqEHAFUDFTBpywtfuRwywkhu1pwG9QGW3zScDgcNohcCfUDsoiKk7vDeleI-SwBbqnE0upze923W4UavhAwGYGAwElJIV0wcjTAjIQ53ko9D0HyQkoZ9NauyycA7D9XmlOERLRzHpJ5oLcF2ZUheX1HF4AvsPn7DZ3jT-5PNtArv9gdd4_IYXHdE-?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/CORSAIR-RM750e-Modular-Low-Noise-12V-2x6/dp/B0DPR6X7JX/ref=sr_1_2?sr=8-2"
+    }
+  ],
+  "cabinets": [
+    {
+      "id": "1",
+      "name": "NZXT H5 Flow",
+      "brand": "NZXT",
+      "price": 94,
+      "category": "Cabinet",
+      "image": "https://images.openai.com/static-rsc-4/CNTjeg1EDYFifc0RgqNelp78NHemuL4ZGgKBpMBru4R7_Dmyahy9It9wivHImWQlK4ueT0gmKmlz8y26mx8NDCRMJA1Tzgxr2u97boBdNTE6VOn2r-QzolrbWYPoblZ_P6daRTRgujbyDW_qkQo80yvFW2R9dyT48JWuCgunHfH0BemhAcQ97Dp97FiZkmxK?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/NZXT-Flow-2024-Mid-Tower-Management/dp/B0D2MK6NML/ref=sr_1_1?sr=8-1"
+    }
+  ],
+  "coolers": [
+    {
+      "id": "1",
+      "name": "Thermalright Peerless Assassin 120 Vision ",
+      "brand": "Thermalright ",
+      "price": 65,
+      "category": "CPU Cooler",
+      "image": "https://m.media-amazon.com/images/I/717xjFXMuWL._SX342_.jpg",
+      "amazonLink": "https://www.amazon.com/Thermalright-Peerless-Assassin-Radiator-Resolving/dp/B0GD1CJ71R/ref=sr_1_3?sr=8-3"
+    },
+    {
+      "id": "2",
+      "name": "Noctua NH-D15",
+      "brand": "Noctua",
+      "price": 109,
+      "category": "CPU Cooler",
+      "image": "https://images.openai.com/static-rsc-4/YJ3bm7ADl7Vx5AHDCIStxUOq7L4mbjYaTyz7tTg59alVH7kJ89188nHgOYa27y2oi5rf0IDFc02s3_B-UBaiJuweWrEIb8-vY2Xu4vr6Gu5NgtTtBn1eBvNrTuctJjGYs4G2kx9wd1KXtNUKk7t23u_ez8_PjwbvLoGpdWrdkMYsqhRGk24ipFZp5nlOPPiB?purpose=fullsize",
+      "amazonLink": "https://www.amazon.com/Noctua-NH-D15-chromax-Black-Dual-Tower-Cooler/dp/B07Y87YHRH/ref=sr_1_2?sr=8-2"
+    },
+    {
+      "id": "3",
+      "name": "Cooler Master Hyper 212",
+      "brand": "Cooler Master",
+      "price": 39,
+      "category": "CPU Cooler",
+      "image": "https://m.media-amazon.com/images/I/7106GHfPmVL._SX342_.jpg",
+      "amazonLink": "https://www.amazon.com/Cooler-Master-Silencio-Anodized-Gun-Metal/dp/B07H25DYM3/ref=sr_1_3?sr=8-3"
+    }
+  ],
+  "cart": [
+    {
+      "name": "Gaming Beast PC",
+      "description": "Intel i5, 16GB RAM, 512GB SSD",
+      "price": 75000,
+      "quantity": 1,
+      "image": "https://th.bing.com/th/id/OIP.ZTjPtdJrWBxWFW4NThCT6gHaHa?w=200&h=200&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "id": "XoFTI2riCZM"
+    }
+  ],
+  "users": [
+    {
+      "name": "bibin",
+      "email": "bin@gmail.com",
+      "password": "1234567890",
+      "id": "1"
+    },
+    {
+      "name": "manu",
+      "email": "manu@gmail.com",
+      "password": "manu12345*",
+      "id": "2"
+    },
+    {
+      "name": "binu",
+      "email": "binu@gmail.com",
+      "password": "binu1234",
+      "id": "3"
+    },
+    {
+      "name": "anu",
+      "email": "anu@gmail.com",
+      "password": "anu@12345",
+      "id": "4"
+    },
+    {
+      "name": "vashu",
+      "email": "vashu@gmail.com",
+      "password": "vash@12345",
+      "id": "5"
+    },
+    {
+      "name": "thoma",
+      "email": "thoma@gmail.com",
+      "password": "thoma@123",
+      "id": "AOrVxh5eLxA"
+    },
+    {
+      "name": "vasu",
+      "email": "vasu@gmail.com",
+      "password": "vasu@123",
+      "id": "7hq59yUlIB4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

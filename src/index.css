@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+.btn-solid {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-styled {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.theme-success {
+  background-color: #198754;
+  color: white;
+}
+
+.theme-success:hover {
+  background-color: #157347;
+}
